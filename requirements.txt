@@ -1,0 +1,7 @@
+numpy==1.26.4
+opencv-python==4.10.0.84
+scipy==1.13.1
+matplotlib==3.8.4
+torch>=2.0
+onnxruntime-gpu[cuda,cudnn]==1.22.0
+protobuf==4.25.8
